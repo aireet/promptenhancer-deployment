@@ -1,0 +1,1 @@
+cd main && /home/echo/miniconda3/envs/florence/bin/python api.py
